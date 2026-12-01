@@ -141,7 +141,6 @@ No se garantiza una nota; queda que el alumno comprenda y defienda cada decisió
 
 ## Estudio y entrega
 
-[DEFENSA.md](DEFENSA.md) contiene el mapa del código y conceptos para preparar la defensa con palabras propias.
 El enunciado exige una cara A4 manuscrita con nombre, README con IA/Autopsia y la misma URL pública de GitHub en Arena y Blackboard.
 Este repositorio es local hasta que se configure y publique un remoto; no contiene credenciales ni configura uno automáticamente.
 
