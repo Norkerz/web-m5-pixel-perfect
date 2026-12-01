@@ -10,5 +10,18 @@
   --color-ink-muted: #526074;
   --color-line: #dce1e8;
   --color-canvas: #f6f7fa;
+  --color-night: #141c2b;
+  --radius-panel: 1.5rem;
+  --shadow-product: 0 24px 70px -24px #17203355;
+  --text-hero-sm: 2.85rem;
+  --text-hero-sm--line-height: 1.06;
+  --text-hero-lg: 4rem;
+  --text-hero-lg--line-height: 1.06;
+}
+
+@layer base {
+  body { margin: 0; min-width: 320px; background: var(--color-canvas); }
+  html { scroll-padding-top: 2rem; }
+  :focus-visible { outline: 3px solid #2563eb; outline-offset: 4px; }
 }
 
