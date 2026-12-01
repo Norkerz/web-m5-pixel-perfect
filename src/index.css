@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
 /* Tokens propios: Tailwind genera utilidades como bg-brand o text-ink. */
 @theme {
@@ -11,17 +12,34 @@
   --color-line: #dce1e8;
   --color-canvas: #f6f7fa;
   --color-night: #141c2b;
+  --color-night-panel: #1b2535;
+  --color-night-line: #36445a;
+  --color-brand-light: #ff9a6d;
   --radius-panel: 1.5rem;
   --shadow-product: 0 24px 70px -24px #17203355;
   --text-hero-sm: 2.85rem;
   --text-hero-sm--line-height: 1.06;
   --text-hero-lg: 4rem;
   --text-hero-lg--line-height: 1.06;
+  /* Bonus: token que genera la utilidad animate-entrada. */
+  --animate-entrada: entrada 650ms ease-out both;
+  @keyframes entrada {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
 }
 
 @layer base {
   body { margin: 0; min-width: 320px; background: var(--color-canvas); }
-  html { scroll-padding-top: 2rem; }
+  html { scroll-padding-top: 2rem; scroll-behavior: smooth; color-scheme: light; }
+  html.dark { color-scheme: dark; }
+  .dark body { background: var(--color-night); color: #f8fafc; }
   :focus-visible { outline: 3px solid #2563eb; outline-offset: 4px; }
+  .dark :focus-visible { outline-color: #93c5fd; }
+  summary::-webkit-details-marker { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }
 

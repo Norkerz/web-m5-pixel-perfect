@@ -7,15 +7,16 @@ const preguntas = [
 function Preguntas() {
   return (
     <section id="preguntas" aria-labelledby="titulo-preguntas" className="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-5 pb-16 sm:px-8 sm:pb-20 md:grid-cols-2 md:gap-16 lg:px-12">
-      <div><p className="text-xs font-bold uppercase tracking-widest text-brand-deep">ANTES DE SEGUIR</p><h2 id="titulo-preguntas" className="mt-4 text-3xl font-bold tracking-tight text-ink sm:text-4xl">Las cosas claras.</h2><p className="mt-4 max-w-sm text-base leading-relaxed text-ink-muted">Lo que necesitas saber sobre esta propuesta y su demostración.</p></div>
-      <div className="divide-y divide-line border-y border-line">
+      <div><p className="text-xs font-bold uppercase tracking-widest text-brand-deep dark:text-brand-light">ANTES DE SEGUIR</p><h2 id="titulo-preguntas" className="mt-4 text-3xl font-bold tracking-tight text-ink dark:text-white sm:text-4xl">Las cosas claras.</h2><p className="mt-4 max-w-sm text-base leading-relaxed text-ink-muted dark:text-slate-300">Lo que necesitas saber sobre esta propuesta y su demostración.</p></div>
+      <div className="divide-y divide-line dark:divide-night-line border-y border-line dark:border-night-line">
         {preguntas.map((pregunta) => <details key={pregunta.titulo} className="group py-5">
-          <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 text-base font-semibold text-ink"><span>{pregunta.titulo}</span><span className="text-2xl font-normal text-brand-deep group-open:rotate-45 motion-reduce:transition-none" aria-hidden="true">+</span></summary>
-          <p className="pb-2 pt-3 text-base leading-relaxed text-ink-muted">{pregunta.respuesta}</p>
+          <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-4 text-base font-semibold text-ink dark:text-white"><span>{pregunta.titulo}</span><span className="text-2xl font-normal text-brand-deep dark:text-brand-light group-open:rotate-45 motion-reduce:transition-none" aria-hidden="true">+</span></summary>
+          <p className="pb-2 pt-3 text-base leading-relaxed text-ink-muted dark:text-slate-300">{pregunta.respuesta}</p>
         </details>)}
       </div>
     </section>
   )
 }
 export default Preguntas
+
 
