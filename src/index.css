@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Tokens propios: Tailwind genera utilidades como bg-brand o text-ink. */
+@theme {
+  --font-sans: "Segoe UI", Arial, sans-serif;
+  --color-brand: #ff5000;
+  --color-brand-deep: #b73700;
+  --color-brand-soft: #fff0e8;
+  --color-ink: #171d28;
+  --color-ink-muted: #526074;
+  --color-line: #dce1e8;
+  --color-canvas: #f6f7fa;
+}
+
